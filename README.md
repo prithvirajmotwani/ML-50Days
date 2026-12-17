@@ -4,8 +4,8 @@ A 50-day machine learning learning challenge. Each day's notes and code live in 
 
 | Day | Topic | Status |
 |-----|-------|--------|
-| [Day 1](Day-01/) | TBD | ⬜ |
-| [Day 2](Day-02/) | TBD | ⬜ |
+| [Day 1](Day-01/) | Python and NumPy refresh: Wine Chemistry by Hand | ✅ |
+| [Day 2](Day-02/) | pandas fundamentals: DC Bike Rentals | ✅ |
 | [Day 3](Day-03/) | TBD | ⬜ |
 | [Day 4](Day-04/) | TBD | ⬜ |
 | [Day 5](Day-05/) | TBD | ⬜ |
